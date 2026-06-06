@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tour by Heart — Premium Delhi tour packages. Explore heritage, culture, food & iconic landmarks with expert local guides. Book your Delhi tour today." />
+  <meta name="keywords" content="Delhi tours, Delhi sightseeing, heritage tours Delhi, Tour by Heart, Delhi travel agency, India Gate tour, Red Fort tour" />
+  <meta name="author" content="Tour by Heart" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Tour by Heart — Discover Delhi With Expert Guides" />
+  <meta property="og:description" content="Premium Delhi tour packages. Heritage, culture, food & shopping tours with professional local guides." />
+  <meta property="og:type" content="website" />
+  <title>Tour by Heart — Premium Delhi Tours & Travel Experiences</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <i class="fas fa-compass"></i>
+        <span>Tour by Heart</span>
+      </div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <p class="loader-text">Crafting Your Delhi Experience...</p>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="header" class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="nav-logo">
+        <i class="fas fa-heart"></i>
+        <span>Tour by <em>Heart</em></span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#places" class="nav-link">Places</a></li>
+        <li><a href="#booking" class="nav-link">Booking</a></li>
+        <li><a href="#privacy" class="nav-link">Privacy Policy</a></li>
+        <li><a href="#disclaimer" class="nav-link">Disclaimer</a></li>
+        <li><a href="#contact" class="nav-link">Contact Us</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slide active" style="background-image:url('assets/images/india-gate.png')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/red-fort.png')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/bangla-sahib.png')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/qutub-minar.png')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/akshardham.png')"></div>
+        <div class="hero-slide" style="background-image:url('assets/images/humayuns-tomb.png')"></div>
+      </div>
+      <div class="hero-overlay"></div>
+
+      <!-- Floating Elements -->
+      <div class="hero-floats" aria-hidden="true">
+        <i class="float-icon f1 fas fa-plane"></i>
+        <i class="float-icon f2 fas fa-map-marker-alt"></i>
+        <i class="float-icon f3 fas fa-camera"></i>
+        <i class="float-icon f4 fas fa-landmark"></i>
+        <i class="float-icon f5 fas fa-utensils"></i>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <span class="hero-badge reveal-text">Delhi's Premier Travel Experience</span>
+          <h1 class="hero-title reveal-text">Discover Delhi With <span>Tour by Heart</span></h1>
+          <p class="hero-subtitle reveal-text">Explore Delhi's heritage, culture, shopping destinations, and iconic landmarks with expert local guides.</p>
+          <div class="hero-buttons reveal-text">
+            <a href="#booking" class="btn btn-primary ripple">Book Your Tour</a>
+            <a href="#places" class="btn btn-outline ripple">Explore Delhi</a>
+          </div>
+        </div>
+
+        <!-- Glassmorphism Booking Box -->
+        <div class="hero-booking glass-card reveal-text">
+          <h3><i class="fas fa-search-location"></i> Quick Tour Search</h3>
+          <form class="hero-search-form" id="heroSearchForm">
+            <div class="form-group">
+              <label for="heroDestination">Destination</label>
+              <select id="heroDestination" name="destination">
+                <option value="">Select a destination</option>
+                <option value="india-gate">India Gate</option>
+                <option value="red-fort">Red Fort</option>
+                <option value="qutub-minar">Qutub Minar</option>
+                <option value="lotus-temple">Lotus Temple</option>
+                <option value="akshardham">Akshardham Temple</option>
+                <option value="bangla-sahib">Bangla Sahib Gurudwara</option>
+                <option value="connaught-place">Connaught Place</option>
+                <option value="chandni-chowk">Chandni Chowk</option>
+                <option value="humayuns-tomb">Humayun's Tomb</option>
+                <option value="lodhi-garden">Lodhi Garden</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="heroDate">Travel Date</label>
+                <input type="date" id="heroDate" name="date" />
+              </div>
+              <div class="form-group">
+                <label for="heroTravelers">Travelers</label>
+                <input type="number" id="heroTravelers" name="travelers" min="1" max="50" value="2" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-gold ripple btn-block">Find Tours</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <a href="#about" aria-label="Scroll down"><i class="fas fa-chevron-down"></i></a>
+      </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Who We Are</span>
+          <h2 class="section-title">About <span>Tour by Heart</span></h2>
+          <p class="section-desc">Your trusted companion for unforgettable Delhi experiences since 2010.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-image reveal">
+            <img src="assets/images/humayuns-tomb-garden.png" alt="Humayun's Tomb gardens in Delhi" loading="lazy" />
+            <div class="about-image-badge glass-card">
+              <i class="fas fa-award"></i>
+              <div>
+                <strong>15+ Years</strong>
+                <span>of Excellence</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <h3>Welcome to Delhi's Finest Tour Experience</h3>
+            <p>Tour by Heart is a Delhi-based premium travel agency dedicated to showcasing the soul of India's capital. From ancient monuments to bustling bazaars, we craft journeys that connect you with the city's rich tapestry of history, culture, and cuisine.</p>
+            <div class="about-mission">
+              <div class="mission-item">
+                <i class="fas fa-bullseye"></i>
+                <div>
+                  <h4>Our Mission</h4>
+                  <p>To deliver world-class, personalized Delhi tours that create lasting memories and deep cultural connections for every traveler.</p>
+                </div>
+              </div>
+              <div class="mission-item">
+                <i class="fas fa-gem"></i>
+                <div>
+                  <h4>Why Choose Us</h4>
+                  <p>Expert licensed guides, luxury vehicles, curated itineraries, 24/7 support, and a passion for Delhi that shines in every tour we conduct.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="counters reveal">
+          <div class="counter-item">
+            <i class="fas fa-smile"></i>
+            <span class="counter" data-target="12500">0</span>
+            <p>Happy Travelers</p>
+          </div>
+          <div class="counter-item">
+            <i class="fas fa-route"></i>
+            <span class="counter" data-target="850">0</span>
+            <p>Guided Tours</p>
+          </div>
+          <div class="counter-item">
+            <i class="fas fa-map-marked-alt"></i>
+            <span class="counter" data-target="45">0</span>
+            <p>Tourist Destinations</p>
+          </div>
+          <div class="counter-item">
+            <i class="fas fa-star"></i>
+            <span class="counter" data-target="98">0</span>
+            <span class="counter-suffix">%</span>
+            <p>Customer Satisfaction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section id="places" class="places section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Explore Delhi</span>
+          <h2 class="section-title">Popular Delhi <span>Destinations</span></h2>
+          <p class="section-desc">Discover the iconic landmarks that make Delhi one of the world's greatest cities.</p>
+        </div>
+
+        <div class="search-bar reveal">
+          <i class="fas fa-search"></i>
+          <input type="text" id="destinationSearch" placeholder="Search destinations..." aria-label="Search destinations" />
+        </div>
+
+        <div class="destinations-grid" id="destinationsGrid">
+          <!-- Cards generated by JS, fallback below -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="services section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">Our Premium <span>Services</span></h2>
+          <p class="section-desc">Tailored experiences designed for every type of traveler.</p>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Tour Packages -->
+    <section id="packages" class="packages section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Tour Packages</span>
+          <h2 class="section-title">Choose Your <span>Experience</span></h2>
+          <p class="section-desc">Flexible packages crafted for unforgettable Delhi adventures.</p>
+        </div>
+        <div class="packages-grid" id="packagesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visual Journey</span>
+          <h2 class="section-title">Delhi <span>Gallery</span></h2>
+          <p class="section-desc">Glimpses of the magic that awaits you in India's capital.</p>
+        </div>
+        <div class="gallery-masonry" id="galleryMasonry"></div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">What Travelers <span>Say</span></h2>
+          <p class="section-desc">Real stories from guests who explored Delhi with us.</p>
+        </div>
+        <div class="testimonial-carousel" id="testimonialCarousel">
+          <div class="testimonial-track" id="testimonialTrack"></div>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+          <button class="carousel-btn prev" id="testimonialPrev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+          <button class="carousel-btn next" id="testimonialNext" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delhi Map -->
+    <section id="map" class="delhi-map section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Interactive Map</span>
+          <h2 class="section-title">Delhi Tourist <span>Map</span></h2>
+          <p class="section-desc">Click on landmarks to explore our curated tour stops across Delhi.</p>
+        </div>
+        <div class="map-wrapper reveal">
+          <div class="map-container" id="delhiMap">
+            <svg viewBox="0 0 800 600" class="map-svg" aria-label="Interactive Delhi tourist map">
+              <defs>
+                <radialGradient id="mapGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="#6B4423" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="800" height="600" fill="#F8F5F0" rx="20"/>
+              <path d="M100,300 Q200,150 400,200 T700,280 Q650,400 500,480 T200,450 Q80,380 100,300" fill="#E8DFD0" stroke="#6B4423" stroke-width="2" opacity="0.5"/>
+              <text x="400" y="40" text-anchor="middle" fill="#6B4423" font-size="22" font-weight="600">New Delhi &amp; Old Delhi</text>
+              <!-- Pins added by JS -->
+            </svg>
+          </div>
+          <div class="map-info glass-card" id="mapInfo">
+            <h4><i class="fas fa-map-pin"></i> Select a Landmark</h4>
+            <p>Click any pin on the map to view destination details and book a tour.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking -->
+    <section id="booking" class="booking section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Reserve Now</span>
+          <h2 class="section-title">Book Your <span>Tour</span></h2>
+          <p class="section-desc">Secure your spot for an unforgettable Delhi experience.</p>
+        </div>
+        <form class="booking-form glass-card reveal" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name <span>*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="John Doe" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email <span>*</span></label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span>*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="travelers">Number of Travelers <span>*</span></label>
+              <input type="number" id="travelers" name="travelers" min="1" max="50" value="2" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="tourPackage">Tour Package <span>*</span></label>
+              <select id="tourPackage" name="tourPackage" required>
+                <option value="">Select a package</option>
+                <option value="basic">Basic — Half Day Delhi Tour (₹2,499)</option>
+                <option value="standard">Standard — Full Day Delhi Tour (₹4,999)</option>
+                <option value="premium">Premium — Luxury Delhi Experience (₹9,999)</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group">
+              <label for="travelDate">Travel Date <span>*</span></label>
+              <input type="date" id="travelDate" name="travelDate" required />
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-group full-width">
+              <label for="specialRequests">Special Requests</label>
+              <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Dietary requirements, accessibility needs, preferred language..."></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary ripple btn-block">Confirm Booking</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Contact <span>Us</span></h2>
+          <p class="section-desc">We're here to help plan your perfect Delhi adventure.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:info@tourbyheart.com">info@tourbyheart.com</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Office Address</h4>
+                <p>42, Connaught Place, Block C<br />New Delhi — 110001, India</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-clock"></i>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Mon — Sat: 8:00 AM — 8:00 PM<br />Sunday: 9:00 AM — 6:00 PM</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="contactName">Your Name</label>
+              <input type="text" id="contactName" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email</label>
+              <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="How can we help?" />
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary ripple btn-block">Send Message</button>
+          </form>
+        </div>
+        <div class="map-embed reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.979489647178!2d77.21672131508195!3d28.63280298240789!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Tour by Heart office location on Google Maps"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section id="privacy" class="legal section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Legal</span>
+          <h2 class="section-title">Privacy <span>Policy</span></h2>
+        </div>
+        <div class="legal-content reveal">
+          <p>At Tour by Heart, we respect your privacy and are committed to protecting your personal data. We collect information you provide when booking tours, contacting us, or subscribing to our newsletter. This includes your name, email, phone number, and travel preferences.</p>
+          <p>We use this information solely to process bookings, improve our services, and communicate with you about your tours. We do not sell or share your personal data with third parties except as required to fulfill your booking (e.g., transport partners) or as required by law.</p>
+          <p>You have the right to access, correct, or delete your personal data at any time by contacting us at <a href="mailto:privacy@tourbyheart.com">privacy@tourbyheart.com</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Disclaimer -->
+    <section id="disclaimer" class="legal section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Legal</span>
+          <h2 class="section-title"><span>Disclaimer</span></h2>
+        </div>
+        <div class="legal-content reveal">
+          <p>Tour by Heart strives to provide accurate and up-to-date information about Delhi tours and destinations. However, tour itineraries, timings, and prices are subject to change due to weather conditions, government regulations, monument closures, or other unforeseen circumstances.</p>
+          <p>We are not liable for any loss, injury, or inconvenience caused by factors beyond our reasonable control. Travelers are advised to carry valid identification and follow guide instructions at all times. By booking with us, you agree to our terms and conditions.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <i class="fas fa-heart"></i>
+            Tour by <em>Heart</em>
+          </a>
+          <p>Premium Delhi tours crafted with passion. Discover the heart of India with expert local guides.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#places">Places</a></li>
+            <li><a href="#booking">Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#disclaimer">Disclaimer</a></li>
+            <li><a href="#terms">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Details</h4>
+          <p><i class="fas fa-envelope"></i> info@tourbyheart.com</p>
+          <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fas fa-map-marker-alt"></i> 42, Connaught Place, New Delhi — 110001</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Tour by Heart. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Terms (anchor target) -->
+  <div id="terms" class="sr-only" aria-hidden="true"></div>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919876543210?text=Hi%20Tour%20by%20Heart!%20I%20want%20to%20book%20a%20Delhi%20tour." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image gallery lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+    <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+    <img src="" alt="" id="lightboxImg" />
+    <button class="lightbox-nav next" id="lightboxNext" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- Success Modal -->
+  <div id="successModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content glass-card">
+      <div class="modal-icon"><i class="fas fa-check-circle"></i></div>
+      <h3 id="modalTitle">Booking Confirmed!</h3>
+      <p id="modalMessage">Thank you for choosing Tour by Heart. We'll contact you shortly to confirm your tour details.</p>
+      <button class="btn btn-primary ripple" id="modalClose">Wonderful!</button>
+    </div>
+  </div>
+
+  <!-- Booking Popup Modal -->
+  <div id="bookingModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-content glass-card booking-modal-content">
+      <button class="modal-close-btn" id="bookingModalClose" aria-label="Close"><i class="fas fa-times"></i></button>
+      <h3 id="bookingModalTitle">Book This Destination</h3>
+      <p id="bookingModalDest"></p>
+      <form id="quickBookingForm">
+        <div class="form-group">
+          <label for="quickName">Full Name</label>
+          <input type="text" id="quickName" required placeholder="Your name" />
+        </div>
+        <div class="form-group">
+          <label for="quickEmail">Email</label>
+          <input type="email" id="quickEmail" required placeholder="your@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="quickPhone">Phone</label>
+          <input type="tel" id="quickPhone" required placeholder="+91 98765 43210" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="quickDate">Date</label>
+            <input type="date" id="quickDate" required />
+          </div>
+          <div class="form-group">
+            <label for="quickTravelers">Travelers</label>
+            <input type="number" id="quickTravelers" min="1" value="2" required />
+          </div>
+        </div>
+        <button type="submit" class="btn btn-gold ripple btn-block">Book Now</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
